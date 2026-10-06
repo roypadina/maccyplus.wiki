@@ -1,0 +1,17 @@
+### MaccyPlus
+
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Actions and Rules](Actions-and-Rules)
+- [Plugins](Plugins)
+- [Command line](Command-line)
+- [Permissions](Permissions)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Credits](Credits)
+- [Releases](https://github.com/roypadina/maccyplus/releases)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)

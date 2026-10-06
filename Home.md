@@ -1,1 +1,39 @@
-Welcome to the maccyplus wiki!
+# MaccyPlus
+
+**A clipboard manager that acts on what you copy.** MaccyPlus is a fork of [Maccy](https://maccy.app), the lightweight macOS clipboard manager, with an automation layer on top: rules, actions, plugins and a headless config CLI. macOS only.
+
+```bash
+brew install --cask roypadina/tap/maccyplus
+```
+
+## MaccyPlus vs upstream Maccy
+
+MaccyPlus keeps everything Maccy does (searchable history, keyboard-first, native UI, private) and adds:
+
+- **Rules** with conditions (URL, email, phone, file path, color hex, image, text, regex, contains-text, source app, soft-wrapped, from a terminal) that match what you copied.
+- **Actions** that do something with it: open as URL, open in an app, web search, reveal in Finder, open a file, transform text, run a macOS Shortcut.
+- **Per-action shortcuts** and **auto-run on copy**.
+- **Plugins** (declarative JSON or sandboxed JavaScript) with a marketplace.
+- A **headless CLI** to manage all of it from scripts or AI coding agents.
+
+Upstream Maccy is a separate project; see [Credits](Credits).
+
+## Pages
+
+- **[Installation](Installation)**: Homebrew, release zip, first launch (not notarized), build from source.
+- **[Usage](Usage)**: popup, search, paste, pin, clear, ignore.
+- **[Actions and Rules](Actions-and-Rules)**: conditions, builtin actions, per-action shortcuts.
+- **[Plugins](Plugins)**: declarative and JavaScript engines, local folders, marketplace.
+- **[Command line](Command-line)**: `MaccyPlus rules add|update|list` and friends.
+- **[Permissions](Permissions)**: Accessibility, Finder Apple Events.
+- **[Troubleshooting](Troubleshooting)**
+- **[FAQ](FAQ)**
+- **[Credits](Credits)**
+
+Requires **macOS Sonoma 14 or newer**.
+
+## Support
+
+If MaccyPlus saves you time with your clipboard, you can support its development. It is optional and always appreciated.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
