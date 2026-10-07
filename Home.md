@@ -15,6 +15,7 @@ MaccyPlus keeps everything Maccy does (searchable history, keyboard-first, nativ
 - **Per-action shortcuts** and **auto-run on copy**.
 - **Plugins** (declarative JSON or sandboxed JavaScript) with a marketplace.
 - A **headless CLI** to manage all of it from scripts or AI coding agents.
+- An **agent clipboard API**: AI agents leave values in your history with a label (which session) and a note (where to run it), shown on the row and matched by search.
 
 Upstream Maccy is a separate project; see [Credits](Credits).
 
@@ -25,6 +26,7 @@ Upstream Maccy is a separate project; see [Credits](Credits).
 - **[Actions and Rules](Actions-and-Rules)**: conditions, builtin actions, per-action shortcuts.
 - **[Plugins](Plugins)**: declarative and JavaScript engines, local folders, marketplace.
 - **[Command line](Command-line)**: `MaccyPlus rules add|update|list` and friends.
+- **[Agent clipboard API](Agent-clipboard-API)**: `MaccyPlus history …`, labels and notes, the Claude Code plugin.
 - **[Permissions](Permissions)**: Accessibility, Finder Apple Events.
 - **[Troubleshooting](Troubleshooting)**
 - **[FAQ](FAQ)**

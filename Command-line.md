@@ -51,3 +51,7 @@ Always start from `rules describe`; it is built from the app's own enums and win
 ```
 
 All output is JSON. Errors go to stderr with a non-zero exit.
+
+## Clipboard history
+
+`"$BIN" history …` lets agents read and manage history items and leave labelled values for you. See [Agent clipboard API](Agent-clipboard-API).

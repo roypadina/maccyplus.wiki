@@ -6,6 +6,7 @@
 - [Actions and Rules](Actions-and-Rules)
 - [Plugins](Plugins)
 - [Command line](Command-line)
+- [Agent clipboard API](Agent-clipboard-API)
 - [Permissions](Permissions)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
