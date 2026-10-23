@@ -30,4 +30,6 @@ cd maccyplus
 xcodebuild build -project Maccy.xcodeproj -scheme Maccy -destination 'platform=macOS'
 ```
 
+The default build is signed ad hoc ("Sign to Run Locally"), so no signing identity or Apple Developer account is needed. `Scripts/build-release.sh` makes a universal build and `build/MaccyPlus.zip`; set `MACCYPLUS_SIGN_IDENTITY` to re-sign it with your own certificate (keeps the Accessibility grant across rebuilds).
+
 Tests: `xcodebuild test -project Maccy.xcodeproj -scheme Maccy -destination 'platform=macOS'`. The project does not use Xcode synchronized file groups, so a new `.swift` file must be added to `Maccy.xcodeproj/project.pbxproj` by hand.
