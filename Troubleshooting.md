@@ -1,6 +1,6 @@
 # Troubleshooting
 
-**macOS says the app cannot be opened.** MaccyPlus is not notarized. Right-click → Open once, or run `xattr -dr com.apple.quarantine "/Applications/MaccyPlus.app"`. See [Installation](Installation).
+**macOS says the app cannot be opened.** MaccyPlus is not notarized. Open it once, then click **Open Anyway** in System Settings → Privacy & Security (macOS 15+), or run `xattr -dr com.apple.quarantine "/Applications/MaccyPlus.app"`. See [Installation](Installation).
 
 **Selecting an item does not paste.** Enable "Paste automatically" in Preferences, and make sure MaccyPlus is enabled under Privacy & Security → Accessibility. See [Permissions](Permissions).
 

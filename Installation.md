@@ -1,6 +1,6 @@
 # Installation
 
-Requires macOS Sonoma 14 or newer.
+Requires macOS 14 Sonoma or later · Apple Silicon and Intel (universal binary).
 
 ## Homebrew
 
@@ -14,7 +14,7 @@ Download the `.zip` from the [latest release](https://github.com/roypadina/maccy
 
 ## First launch (not notarized)
 
-MaccyPlus is self-signed, not notarized, so macOS may block it the first time. Either right-click **MaccyPlus** in `/Applications` → **Open** (once), or clear the quarantine flag:
+MaccyPlus is self-signed, not notarized, so macOS blocks it the first time. Open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway** (macOS 15 and later; right-click → Open no longer works there), or clear the quarantine flag:
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/MaccyPlus.app"

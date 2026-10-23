@@ -32,7 +32,7 @@ Upstream Maccy is a separate project; see [Credits](Credits).
 - **[FAQ](FAQ)**
 - **[Credits](Credits)**
 
-Requires **macOS Sonoma 14 or newer**.
+Requires **macOS 14 Sonoma or later** · Apple Silicon and Intel (universal binary).
 
 ## Support
 
