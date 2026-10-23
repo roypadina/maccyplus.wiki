@@ -12,6 +12,7 @@
 - [FAQ](FAQ)
 - [Credits](Credits)
 - [Releases](https://github.com/roypadina/maccyplus/releases)
+- [Feature requests and contributing](Feature-requests-and-contributing)
 
 ---
 

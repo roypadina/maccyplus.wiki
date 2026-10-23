@@ -31,6 +31,7 @@ Upstream Maccy is a separate project; see [Credits](Credits).
 - **[Troubleshooting](Troubleshooting)**
 - **[FAQ](FAQ)**
 - **[Credits](Credits)**
+- **[Feature requests and contributing](Feature-requests-and-contributing)**: how to ask, supporters first, PR rules.
 
 Requires **macOS 14 Sonoma or later** · Apple Silicon and Intel (universal binary).
 
