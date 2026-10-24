@@ -16,9 +16,26 @@ Kind (URL, email, phone, file path, color hex, image, text), path type (file or 
 | `runShortcut` | Runs a macOS Shortcut by name. |
 | `revealInFinder` | Folder path opens that folder; file path opens the containing folder with the file selected. Accepts `/abs`, `~/rel`, `file://` URLs and copied Finder items. |
 | `openFile` | Opens the copied path with its default app; a folder opens in Finder. Same path forms as reveal. |
+| `ntfy` | Sends the clip to an [ntfy](https://ntfy.sh) topic (since 2.9.0). Text as the message; copied files and images as attachments. See below. |
 | `transform` | Rewrites the text: `trim`, `uppercase`, `lowercase`, `stripFormatting`, `unwrap`, `fixKeyboardLayout` (EN and HE, direction auto-detected). |
 
 `revealInFinder` and `openFile` pair with the **file path** kind condition. Put such a rule above any "kind = text" rule so the global default-action shortcut prefers it. MaccyPlus is sandboxed with a read-only filesystem exception, so a file opened this way may be read-only in the receiving app.
+
+## Send to ntfy
+
+The **Send to ntfy** action (`builtin.ntfy`) publishes the clip to an ntfy topic, so it reaches your phone or any ntfy client.
+
+| Field | |
+|---|---|
+| Server | Empty = `https://ntfy.sh`. Your own server works too; `https://` is added if missing. |
+| Topic | Required. |
+| Title | Optional. |
+| Tags | Optional, comma-separated. Emoji names (`warning`, `tada`, `computer`) show as emoji. |
+| Username / Password | For protected topics. Username empty + an access token (`tk_…`) in Password = token login. |
+
+The password is stored in your Keychain; the rule keeps only a `keychain:<id>` reference, so it never appears in the settings file or in `rules list`. Copied files go as attachments, one message per file; a copied image goes as a PNG. ntfy.sh accepts attachments up to 15 MB; a self-hosted server needs attachments enabled. A notification says whether the send worked; a failure also beeps.
+
+Tip: give the action a per-action shortcut. It then sends whatever you copied last, whatever its kind.
 
 ## Unwrap soft-wrapped terminal commands
 

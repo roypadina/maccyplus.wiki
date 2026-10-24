@@ -14,4 +14,12 @@ On first launch, grant it when prompted: System Settings → Privacy & Security 
 
 MaccyPlus is sandboxed with a read-only filesystem exception. A file opened with the **Open file** action may be read-only in the receiving app.
 
+## Notifications and Keychain
+
+**Needed for:** the **Send to ntfy** action. It shows a notification after each send (macOS asks once), and the first send with a password may ask to let MaccyPlus read its own Keychain item.
+
+## Network
+
+The **Send to ntfy** action talks only to the server you set in the rule.
+
 No other permissions are requested.
