@@ -16,7 +16,7 @@ MaccyPlus is sandboxed with a read-only filesystem exception. A file opened with
 
 ## Notifications and Keychain
 
-**Needed for:** the **Send to ntfy** action. It shows a notification after each send (macOS asks once), and the first send with a password may ask to let MaccyPlus read its own Keychain item.
+**Needed for:** the **Send to ntfy** action. It shows a notification after each send (macOS asks once). Since 2.9.1, passwords are saved through macOS's `security` tool, so updates read them without a Keychain prompt. A password saved by 2.9.0 may ask once ("security wants to use…"): enter your login password and click **Always Allow**.
 
 ## Network
 
