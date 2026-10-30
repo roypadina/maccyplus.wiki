@@ -4,7 +4,7 @@
 
 **Needed for:** pasting automatically into the frontmost app.
 
-On first launch, grant it when prompted: System Settings → Privacy & Security → **Accessibility** → turn on **MaccyPlus**. Without it, selecting an item copies it but does not paste.
+Grant it from the **Welcome** window (**Allow Accessibility…**), or when you first paste, or by hand: System Settings → Privacy & Security → **Accessibility** → turn on **MaccyPlus**. Since 2.10.0 MaccyPlus no longer asks at every launch. Without it, selecting an item copies it but does not paste.
 
 ## Apple Events to Finder
 

@@ -1,6 +1,6 @@
 # Usage
 
-1. **⇧⌘C** pops up MaccyPlus (or click its menu bar icon).
+1. **⌥⌘C** pops up MaccyPlus (or click its menu bar icon).
 2. Type to search.
 3. **Enter**, click, or **⌘n** copies the item.
 4. **⌥Enter**, **⌥click** or **⌥n** copies and pastes it.
@@ -10,7 +10,8 @@
 8. **⌥P** pins or unpins an item. Pinned items stay on top with a permanent shortcut.
 9. **Clear** in the menu clears unpinned items (**⌥⌘⌫**). Hold **⌥** on the menu item, or press **⇧⌥⌘⌫**, to clear pinned items too.
 10. Click the menu bar icon with **⌥** held to disable MaccyPlus and ignore new copies. With **⌥⇧** held, ignore only the next copy.
-11. **⌘,** opens Preferences.
+11. **⌥⌘1** to **⌥⌘9** run the nth action of the selected item (numbered in the Actions list; it was **⌃1** to **⌃9** before 2.10.0, which macOS reserves for switching Desktops). VoiceOver offers the same actions on each row.
+12. **⌘,** opens Preferences.
 
 To run actions on copied values, see [Actions and Rules](Actions-and-Rules).
 

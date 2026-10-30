@@ -20,7 +20,7 @@ MaccyPlus is self-signed, not notarized, so macOS blocks it the first time. Open
 xattr -dr com.apple.quarantine "/Applications/MaccyPlus.app"
 ```
 
-It is a menu bar app (no Dock icon). When prompted, grant Accessibility so paste works. See [Permissions](Permissions).
+It is a menu bar app (no Dock icon). On first launch a **Welcome** window explains the menu bar icon and has an **Open at Login** switch and an **Allow Accessibility…** button. Accessibility is only needed to paste; copying works without it. Open the window again from **About → Welcome Guide…**. See [Permissions](Permissions).
 
 ## Build from source
 

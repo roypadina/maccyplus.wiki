@@ -4,6 +4,8 @@
 
 **Selecting an item does not paste.** Enable "Paste automatically" in Preferences, and make sure MaccyPlus is enabled under Privacy & Security → Accessibility. See [Permissions](Permissions).
 
+**The menu bar icon is missing.** Press **⌥⌘C** to open the history, or open MaccyPlus again from Applications. Turn the icon back on in Preferences → Appearance → Show menu icon.
+
 **Reveal in Finder does nothing.** Allow the "control Finder" prompt (Privacy & Security → Automation). Also check the rule matches (kind = file path) and sits above any broader rule.
 
 **A rule does not fire.** Rules match top to bottom and auto-run fires the first match. Check conditions with `all` vs `any`, and reorder with `rules move`.

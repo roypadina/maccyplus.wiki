@@ -1,6 +1,6 @@
 # Actions and Rules
 
-An **action rule** has **conditions** (when it applies) and ordered **actions** (what it does). A rule can run from the popup's right-click menu, from the global default-action shortcut, from a per-action shortcut, or automatically the moment a matching value is copied. Edit rules in **Preferences → Actions**, or from the [command line](Command-line).
+An **action rule** has **conditions** (when it applies) and ordered **actions** (what it does). A rule can run from the popup's right-click menu, from the global default-action shortcut, from a per-action shortcut, or automatically the moment a matching value is copied. With an item selected in the popup, **⌥⌘1** to **⌥⌘9** run the nth matching action. Edit rules in **Preferences → Actions**, or from the [command line](Command-line).
 
 ## Conditions
 
