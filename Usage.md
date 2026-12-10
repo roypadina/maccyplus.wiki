@@ -13,7 +13,7 @@
 11. **⌥⌘1** to **⌥⌘9** run the nth action of the selected item (numbered in the Actions list; it was **⌃1** to **⌃9** before 2.10.0, which macOS reserves for switching Desktops). VoiceOver offers the same actions on each row.
 12. **⌘,** opens Preferences.
 13. **MaccyPlus Guide** at the bottom of the history (also in the menu bar icon's right-click menu, About and Settings › General) opens a short tour. It opens by itself once on a fresh install; **Skip** closes it on any page.
-14. **What's New**: after an update that brings new features, a short What's New window shows them once. A launch at login opens nothing; the right-click menu marks **What's New in MaccyPlus** as New instead. Turn it off in Settings › General › **Show What's New after updates**.
+14. **What's New**: after an update that brings new features, a short What's New window shows them once. A launch at login opens nothing; the right-click menu marks **What's New in MaccyPlus** as New instead.
 15. **Check for Updates…** sits at the bottom of the history and in the right-click menu.
 
 To run actions on copied values, see [Actions and Rules](Actions-and-Rules).
