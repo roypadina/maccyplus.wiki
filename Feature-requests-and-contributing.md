@@ -2,6 +2,10 @@
 
 MaccyPlus is built by one person, in the evenings, and shaped by what people ask for. Here is how to ask, and how to help.
 
+## From the app
+
+The quickest way: **Report a Bug…** or **Request a Feature…** in the menu-bar icon's right-click menu (hold ⌥ for a preview of the card below). Write it in the app and it becomes a public GitHub issue, no GitHub account needed, so leave out anything private. You choose whether to include a few app and Mac details (app version, macOS version, Accessibility, Paste automatically, number of rules). Add your Ko-fi name to a feature request and it goes to the front of the queue. Now and then, at the same quiet moment as the Ko-fi card, a small card asks whether anything is broken or missing; **Don't Ask Again** stops it for good. What the app sends, and how to turn it off, is in the [README's Privacy section](https://github.com/roypadina/maccyplus#privacy).
+
 ## Request a feature
 
 1. Search the [open requests](https://github.com/roypadina/maccyplus/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) first. If your idea is there, add a 👍 and a comment with your use case.

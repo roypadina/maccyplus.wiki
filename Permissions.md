@@ -20,6 +20,14 @@ MaccyPlus is sandboxed with a read-only filesystem exception. A file opened with
 
 ## Network
 
-The **Send to ntfy** action talks only to the server you set in the rule.
+MaccyPlus talks to the network only for:
+
+- the **Send to ntfy** action: only the server you set in the rule;
+- the update check: it downloads the release feed from GitHub;
+- the plugin marketplace, when you install a plugin;
+- one anonymous usage report a day, which you can turn off in Settings › General › Share anonymous usage data;
+- a bug report or feature request, when you send one from the app.
+
+What the usage report and the bug report hold is listed in the [README's Privacy section](https://github.com/roypadina/maccyplus#privacy). Your clipboard history is never sent.
 
 No other permissions are requested.
